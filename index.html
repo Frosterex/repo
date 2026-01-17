@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Steam Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="navbar">
+    <nav class="nav-container">
+      <span class="logo">STEAM</span>
+
+      <div class="controls">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search games..."
+          aria-label="Search games"
+        />
+
+        <label class="eco-toggle">
+          <input type="checkbox" id="ecoMode" />
+          Eco Mode
+        </label>
+      </div>
+    </nav>
+  </header>
+
+  <section class="featured">
+    <h2>Featured & Recommended</h2>
+  </section>
+
+  <main id="gameList" class="game-grid" aria-live="polite">
+    <!-- Game cards injected by JavaScript -->
+  </main>
+
+  <footer class="footer">
+    <p>Green Software Prototype – Steam Store</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
