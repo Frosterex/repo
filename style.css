@@ -51,11 +51,15 @@ input[type="search"] {
 ===================== */
 .featured {
   padding: 16px 24px;
+  background: linear-gradient(to right, #1b2838, #2a475e);
+  border-radius: 6px;
+  margin: 16px 24px;
 }
 
 .featured h2 {
   margin: 0;
   color: #ffffff;
+  font-weight: normal;
 }
 
 /* =====================
@@ -72,6 +76,14 @@ input[type="search"] {
   background-color: #2a475e;
   border-radius: 4px;
   overflow: hidden;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+
+.game-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
 }
 
 .game-card img {
@@ -83,6 +95,7 @@ input[type="search"] {
   margin: 10px;
   font-size: 14px;
   color: #ffffff;
+  text-align: center;
 }
 
 /* =====================
@@ -96,7 +109,7 @@ input[type="search"] {
 }
 
 /* =====================
-   Eco Mode (Low Energy)
+   Eco Mode
 ===================== */
 body.eco {
   background-color: #000000;
